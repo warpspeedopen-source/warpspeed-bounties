@@ -1,0 +1,14 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Message</title>
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'none'">
+</head>
+<body>
+    <h1>{{ subject }}</h1>
+    <div class="message-content">
+        {{ content|escape }}  {# Using Django's built-in escape filter #}
+    </div>
+</body>
+</html>
