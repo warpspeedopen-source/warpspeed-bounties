@@ -1,0 +1,68 @@
+{
+  "name": "nodejs-attachment-summarizer",
+  "version": "1.0.0",
+  "description": "Node.js service for summarizing email attachments",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node-dev --respawn --transpile-only src/index.ts",
+    "test": "vitest",
+    "test:coverage": "vitest --coverage",
+    "test:watch": "vitest --watch",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:studio": "prisma studio",
+    "lint": "eslint src --ext .ts",
+    "lint:fix": "eslint src --ext .ts --fix",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "email",
+    "attachments",
+    "summarization",
+    "aws",
+    "sqs",
+    "google-cloud-storage",
+    "llm",
+    "typescript",
+    "nodejs"
+  ],
+  "author": "AI Team",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^5.8.1",
+    "express": "^4.18.2",
+    "helmet": "^7.1.0",
+    "cors": "^2.8.5",
+    "zod": "^3.22.4",
+    "dotenv": "^16.3.1",
+    "aws-sdk": "^2.1509.0",
+    "@google-cloud/storage": "^7.1.0",
+    "pdf-parse": "^1.1.1",
+    "docx": "^8.5.0",
+    "html-to-text": "^9.0.0",
+    "pino": "^8.17.0",
+    "pino-pretty": "^10.3.1",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/cors": "^2.8.17",
+    "@types/node": "^20.10.5",
+    "@types/uuid": "^9.0.7",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "eslint": "^8.56.0",
+    "prisma": "^5.8.1",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.0.4",
+    "@vitest/coverage-v8": "^1.0.4",
+    "@vitest/ui": "^1.0.4"
+  },
+  "engines": {
+    "node": ">=18.18.0"
+  }
+}
