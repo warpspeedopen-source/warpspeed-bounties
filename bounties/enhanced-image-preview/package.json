@@ -1,0 +1,21 @@
+{
+  "name": "enhanced-image-preview",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-screen image preview for React Native: pinch zoom, pan, swipe navigation, download, share and delete.",
+  "main": "src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --experimental-test-module-mocks --no-warnings --test src/__tests__/gestureCore.test.ts src/__tests__/actionHelpers.test.ts"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "react": "^19.0.0",
+    "react-native": "^0.89.0",
+    "typescript": "^5.9.3"
+  }
+}
